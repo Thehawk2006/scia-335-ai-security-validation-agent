@@ -2,9 +2,10 @@
 
 This Stage 3 project uses a human-in-the-loop agent to validate security controls in the PHARMACY Windows domain. The host reviewer sends a requirement, available test IDs, and collected evidence to the OpenAI API. The VM collector checks the selected ID and machine, displays the fixed command, and requires the operator to type `YES` before execution. The operator reviews the evidence and makes the final decision.
 
-# Report Link:
-  [Read the Stage 3 validation report (PDF)](SCIA%20335%20Stage%203%20Report.pdf)
-
+# Stage 1, 2, & 3 Report Links:
+- [Stage 3 – AI Security Validation](STAGE_3_LINK) — I used a human-in-the-loop Python agent to validate six controls and independently checked its findings against evidence from the lab.
+- [Stage 2 – Windows Domain Hardening](STAGE_2_LINK) — I configured and tested controls for HTTPS, FTP over TLS, SMB signing, remote access, password policies, and software installation restrictions.
+- [Stage 1 – Building the PHARMACY Lab](STAGE_1_LINK) — I built an isolated Windows domain, configured Active Directory, DNS, and DHCP, joined the Manager and Sales clients, and tested connectivity and network services.
 ## Where to start
 
 Extract the ZIP before opening the scripts. You can review the saved run without an API key or a live VM.

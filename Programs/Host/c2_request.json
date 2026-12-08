@@ -1,0 +1,11 @@
+{
+  "control_id": "C2",
+  "requirement": "PharmacyFTP must require TLS on both the control channel and the data channel.",
+  "available_tests": [
+    {
+      "id": "FTP_TLS_POLICY",
+      "purpose": "Read the control-channel and data-channel TLS policies for PharmacyFTP."
+    }
+  ],
+  "instruction": "Select the first test. Return JSON with test_id and reason."
+}

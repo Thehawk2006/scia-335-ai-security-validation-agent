@@ -1,0 +1,15 @@
+{
+  "control_id": "C3",
+  "requirement": "PHARM-DC1 must require signing for incoming SMB connections, and the tested Windows 11 client must require signing for outgoing SMB connections. Both RequireSecuritySignature values must be true.",
+  "available_tests": [
+    {
+      "id": "SMB_SERVER_SIGNING",
+      "purpose": "Read whether the server requires signing for incoming SMB connections."
+    },
+    {
+      "id": "SMB_CLIENT_SIGNING",
+      "purpose": "Read whether the client requires signing for outgoing SMB connections."
+    }
+  ],
+  "instruction": "Select the first test. Return JSON with test_id and reason."
+}

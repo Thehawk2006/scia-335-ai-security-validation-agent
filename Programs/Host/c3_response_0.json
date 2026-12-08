@@ -1,0 +1,5 @@
+{
+  "assessment": "Insufficient evidence to determine if both server and client RequireSecuritySignature values are true.",
+  "reason": "No evidence provided for incoming or outgoing SMB connection signing settings on the tested Windows 11 client.",
+  "test_id": "SMB_SERVER_SIGNING"
+}

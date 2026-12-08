@@ -1,0 +1,8 @@
+﻿{
+    "control_id":  "C4",
+    "test_id":  "RDP_SETTING",
+    "host_name":  "PHARM-DC1",
+    "value":  1,
+    "execution":  "manual",
+    "time_utc":  "2026-12-02T01:50:57.8452526Z"
+}

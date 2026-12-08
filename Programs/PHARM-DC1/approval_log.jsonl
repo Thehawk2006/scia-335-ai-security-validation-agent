@@ -1,0 +1,2 @@
+{"time_utc": "2026-12-02T01:47:56.083732+00:00", "control": "C4", "test_id": "RDP_SETTING", "run_on": "PHARM-DC1", "approved": true}
+{"time_utc": "2026-12-03T16:10:45.974865+00:00", "control": "C4", "test_id": "RDP_PORT", "run_on": "Windows 11 Client", "approved": true}

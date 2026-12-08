@@ -1,0 +1,9 @@
+{
+  "control_id": "C2",
+  "test_id": "FTP_TLS_POLICY",
+  "machine": "PHARM-DC1",
+  "time_utc": "2026-12-04T00:42:03.275230+00:00",
+  "exit_code": 0,
+  "stdout": "{\"ControlChannel\":\"SslRequire\",\"DataChannel\":\"SslRequire\"}\n",
+  "stderr": ""
+}

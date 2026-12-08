@@ -1,0 +1,27 @@
+{
+    "C1": {
+      "name": "HTTPS required",
+      "requirement": "The PHARMACY IIS site must serve the same page over trusted HTTPS and reject plain HTTP because SSL is required.",
+      "test_ids": ["HTTPS_PAGE", "HTTP_PAGE"]
+    },
+    "C2": {
+        "name": "FTP requires TLS",
+         "requirement": "PharmacyFTP must require TLS on both the control channel and the data channel.",
+        "test_ids": ["FTP_TLS_POLICY"]
+    },
+    "C3":{
+        "name": "SMB signing required",
+        "requirement": "PHARM-DC1 must require signing for incoming SMB connections, and the tested Windows 11 client must require signing for outgoing SMB connections. Both RequireSecuritySignature values must be true.",
+        "test_ids": ["SMB_SERVER_SIGNING", "SMB_CLIENT_SIGNING"]
+    },
+    "C4": {
+        "name": "Remote Desktop Disabled",
+        "requirement": "PHARM-DC1 must deny Remote Desktop connections.",
+        "test_ids": ["RDP_PORT", "RDP_SETTING"]
+    },
+    "C5": {
+        "name": "Manager password and lockout policy",
+        "requirement": "The designated Manager test account must receive PSO-Managers with a minimum password length of 12, complexity enabled, a minimum password age of 10 days, a lockout threshold of 4, a lockout duration of 20 minutes, and a lockout observation window of 20 minutes.",
+        "test_ids": ["MANAGER_EFFECTIVE_POLICY"]
+    }
+}

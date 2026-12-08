@@ -1,0 +1,15 @@
+{
+  "control_id": "C4",
+  "requirement": "PHARM-DC1 must deny Remote Desktop connections.",
+  "available_tests": [
+    {
+      "id": "RDP_PORT",
+      "purpose": "Check whether the client can reach PHARM-DC1 on TCP port 3389."
+    },
+    {
+      "id": "RDP_SETTING",
+      "purpose": "Check whether the server is configured to deny Remote Desktop connections."
+    }
+  ],
+  "instruction": "Choose one available test for the initial check. Return a JSON object with test_id and reason."
+}

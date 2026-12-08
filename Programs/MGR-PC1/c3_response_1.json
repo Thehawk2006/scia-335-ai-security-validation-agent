@@ -1,0 +1,5 @@
+{
+  "assessment": "fail",
+  "reason": "Evidence only shows that PHARM-DC1 requires signing for incoming SMB connections (RequireSecuritySignature=true). There is no evidence provided for the Windows 11 client requiring signing for outgoing SMB connections.",
+  "test_id": "SMB_CLIENT_SIGNING"
+}

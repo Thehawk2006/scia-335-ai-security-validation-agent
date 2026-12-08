@@ -1,0 +1,10 @@
+{
+  "control_id": "C6",
+  "requirement": "The designated Sales user on SALES-PC1 must be prevented from installing the tested 7-Zip MSI.",
+  "available_tests": [
+    {
+      "id": "SALES_MSI_RESULT",
+      "purpose": "Review the Sales account context and the observed outcome of the manual MSI installation attempt."
+    }
+  ]
+}

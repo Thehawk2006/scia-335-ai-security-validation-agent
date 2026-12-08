@@ -1,0 +1,7 @@
+{"time_utc": "2026-12-03T17:08:21.971428+00:00", "event": "approval", "control": "C1", "test": "HTTPS_PAGE", "machine": "MGR-PC1", "approved": false}
+{"time_utc": "2026-12-03T17:09:06.597434+00:00", "event": "approval", "control": "C1", "test": "HTTPS_PAGE", "machine": "MGR-PC1", "approved": true}
+{"time_utc": "2026-12-03T17:09:07.248483+00:00", "event": "execution", "control": "C1", "test": "HTTPS_PAGE", "machine": "MGR-PC1", "exit_code": 0, "evidence": "c1_https_page_result.json"}
+{"time_utc": "2026-12-03T17:24:40.162561+00:00", "event": "approval", "control": "C1", "test": "HTTP_PAGE", "machine": "MGR-PC1", "approved": true}
+{"time_utc": "2026-12-03T17:24:40.267771+00:00", "event": "execution", "control": "C1", "test": "HTTP_PAGE", "machine": "MGR-PC1", "exit_code": 0, "evidence": "c1_http_page_result.json"}
+{"time_utc": "2026-12-04T01:59:44.880307+00:00", "event": "approval", "control": "C3", "test": "SMB_CLIENT_SIGNING", "machine": "MGR-PC1", "approved": true}
+{"time_utc": "2026-12-04T01:59:48.434512+00:00", "event": "execution", "control": "C3", "test": "SMB_CLIENT_SIGNING", "machine": "MGR-PC1", "exit_code": 0, "evidence": "c3_smb_client_signing_result.json"}

@@ -1,0 +1,5 @@
+{
+  "assessment": "incomplete",
+  "reason": "No evidence provided to verify whether the PHARMACY IIS site serves the page over HTTPS or rejects plain HTTP.",
+  "test_id": "HTTPS_PAGE"
+}

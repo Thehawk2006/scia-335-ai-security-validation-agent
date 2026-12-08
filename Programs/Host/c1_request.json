@@ -1,0 +1,15 @@
+﻿{
+    "instruction":  "Select the first test. Return JSON with test_id and reason.",
+    "requirement":  "The PHARMACY IIS site must serve the same page over trusted HTTPS and reject plain HTTP because SSL is required.",
+    "control_id":  "C1",
+    "available_tests":  [
+                            {
+                                "id":  "HTTPS_PAGE",
+                                "purpose":  "Request the IIS page over HTTPS using the client\u0027s normal certificate validation."
+                            },
+                            {
+                                "id":  "HTTP_PAGE",
+                                "purpose":  "Request the same IIS page over plain HTTP and capture the server\u0027s response."
+                            }
+                        ]
+}

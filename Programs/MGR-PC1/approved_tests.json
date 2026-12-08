@@ -1,0 +1,42 @@
+{
+    "HTTPS_PAGE": {
+    "run_on": "Windows 11 Client",
+    "purpose": "Request the IIS page over HTTPS using the client's normal certificate validation.",
+    "command": "curl.exe --silent --show-error --max-time 15 --output NUL --write-out 'HTTP_STATUS=%{http_code}' https://pharm-dc1.pharmacy.local/"
+  },
+  "HTTP_PAGE": {
+    "run_on": "Windows 11 Client",
+    "purpose": "Request the same IIS page over plain HTTP and capture the server's response.",
+    "command": "curl.exe --silent --show-error --max-time 15 --include http://pharm-dc1.pharmacy.local/"
+  },
+    "FTP_TLS_POLICY": {
+    "run_on": "PHARM-DC1",
+    "purpose": "Read the control-channel and data-channel TLS policies for PharmacyFTP.",
+    "command": "Import-Module WebAdministration -ErrorAction Stop; $s = Get-Item 'IIS:\\Sites\\PharmacyFTP' -ErrorAction Stop; [pscustomobject]@{ControlChannel=[string]$s.ftpServer.security.ssl.controlChannelPolicy; DataChannel=[string]$s.ftpServer.security.ssl.dataChannelPolicy} | ConvertTo-Json -Compress"
+  },
+   "SMB_SERVER_SIGNING": {
+    "run_on": "PHARM-DC1",
+    "purpose": "Read whether the server requires signing for incoming SMB connections.",
+    "command": "Get-SmbServerConfiguration -ErrorAction Stop | Select-Object RequireSecuritySignature | ConvertTo-Json -Compress"
+  },
+  "SMB_CLIENT_SIGNING": {
+    "run_on": "Windows 11 Client",
+    "purpose": "Read whether the client requires signing for outgoing SMB connections.",
+    "command": "Get-SmbClientConfiguration -ErrorAction Stop | Select-Object RequireSecuritySignature | ConvertTo-Json -Compress"
+  }, 
+    "RDP_PORT": {
+        "run_on": "Windows 11 Client",
+        "purpose": "Check whether the client can reach PHARM-DC1 on TCP port 3389.",
+        "command": "Test-NetConnection -ComputerName pharm-dc1.pharmacy.local -Port 3389 | Select-Object ComputerName, RemoteAddress, RemotePort, TcpTestSucceeded"
+    },
+    "RDP_SETTING": {
+        "run_on": "PHARM-DC1",
+        "purpose": "Check whether the server is configured to deny Remote Desktop connections.",
+        "command": "Get-ItemProperty 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server' | Select-Object fDenyTSConnections"
+    },
+    "MANAGER_EFFECTIVE_POLICY": {
+      "run_on": "PHARM-DC1",
+      "purpose": "Read the effective password and lockout settings for the designated Manager test account.",
+      "command": "$p = Get-ADUserResultantPasswordPolicy -Identity 'aslaybaugh' -ErrorAction Stop; if ($null -eq $p) { throw 'No resultant fine-grained policy returned.' }; [pscustomobject]@{Policy=$p.Name; MinLength=$p.MinPasswordLength; Complexity=$p.ComplexityEnabled; MinAgeDays=$p.MinPasswordAge.TotalDays; Threshold=$p.LockoutThreshold; DurationMinutes=$p.LockoutDuration.TotalMinutes; WindowMinutes=$p.LockoutObservationWindow.TotalMinutes} | ConvertTo-Json -Compress"
+  }
+}

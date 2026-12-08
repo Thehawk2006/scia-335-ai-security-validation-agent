@@ -1,0 +1,4 @@
+{
+  "test_id": "RDP_SETTING",
+  "reason": "Checking the server configuration directly verifies if PHARM-DC1 is set to deny Remote Desktop connections, aligning precisely with the requirement PHARM-DC1 must deny Remote Desktop connections."
+}

@@ -5,7 +5,7 @@ This Stage 3 project uses a human-in-the-loop agent to validate security control
 # Stage 1, 2, & 3 Report Links:
 - [Stage 3 – AI Security Validation](SCIA.335.Stage.3.Report.pdf) — I used a human-in-the-loop Python agent to validate six controls and independently checked its findings against evidence from the lab.
 - [Stage 2 – Windows Domain Hardening](SCIA.335.Final.Project.Stage.2.Report.pdf) — I configured and tested controls for HTTPS, FTP over TLS, SMB signing, remote access, password policies, and software installation restrictions.
-- [Stage 1 – Building the PHARMACY Lab](SCIA.335.Final.Project.Stage.1.Report%20(1).pdf) — I built an isolated Windows domain, configured Active Directory, DNS, and DHCP, joined the Manager and Sales clients, and tested connectivity and network services.
+- [Stage 1 – Building the PHARMACY Lab](https://github.com/user-attachments/files/36060721/SCIA.335.Final.Project.Stage.1.Report.pdf) — I built an isolated Windows domain, configured Active Directory, DNS, and DHCP, joined the Manager and Sales clients, and tested connectivity and network services.
 ## Where to start
 
 Extract the ZIP before opening the scripts. You can review the saved run without an API key or a live VM.

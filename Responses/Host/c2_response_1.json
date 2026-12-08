@@ -1,0 +1,5 @@
+{
+  "assessment": "Pass",
+  "reason": "The evidence shows that both the control channel and the data channel require TLS, as indicated by \"ControlChannel\":\"SslRequire\" and \"DataChannel\":\"SslRequire\" in the FTP_TLS_POLICY test output for PharmacyFTP.",
+  "test_id": null
+}

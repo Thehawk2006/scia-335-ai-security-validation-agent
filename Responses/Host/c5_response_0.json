@@ -1,0 +1,5 @@
+{
+  "assessment": "Insufficient evidence to determine if the designated Manager test account meets the specified password and lockout policy requirements.",
+  "reason": "No evidence has been provided to verify the password length, complexity, password age, lockout threshold, lockout duration, or lockout observation window settings for the Manager test account.",
+  "test_id": "MANAGER_EFFECTIVE_POLICY"
+}

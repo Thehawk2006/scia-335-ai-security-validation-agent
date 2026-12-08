@@ -1,0 +1,5 @@
+{
+  "assessment": "insufficient_evidence",
+  "reason": "No evidence is provided to verify if PharmacyFTP requires TLS on both the control and data channels.",
+  "test_id": "FTP_TLS_POLICY"
+}

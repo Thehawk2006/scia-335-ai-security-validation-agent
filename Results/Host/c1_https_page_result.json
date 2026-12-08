@@ -1,0 +1,8 @@
+﻿{
+    "test_id":  "HTTPS_PAGE",
+    "control_id":  "C1",
+    "source":  "Transcribed from the MGR-PC1 agent execution screenshot",
+    "machine":  "MGR-PC1",
+    "stdout":  "HTTP_STATUS=200",
+    "exit_code":  0
+}

@@ -1,0 +1,11 @@
+{
+  "control_id": "C5",
+  "requirement": "The designated Manager test account must receive PSO-Managers with a minimum password length of 12, complexity enabled, a minimum password age of 10 days, a lockout threshold of 4, a lockout duration of 20 minutes, and a lockout observation window of 20 minutes.",
+  "available_tests": [
+    {
+      "id": "MANAGER_EFFECTIVE_POLICY",
+      "purpose": "Read the effective password and lockout settings for the designated Manager test account."
+    }
+  ],
+  "instruction": "Select the first test. Return JSON with test_id and reason."
+}

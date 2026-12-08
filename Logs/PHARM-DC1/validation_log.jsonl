@@ -1,0 +1,6 @@
+{"time_utc": "2026-12-04T00:42:00.270604+00:00", "event": "approval", "control": "C2", "test": "FTP_TLS_POLICY", "machine": "PHARM-DC1", "approved": true}
+{"time_utc": "2026-12-04T00:42:03.276443+00:00", "event": "execution", "control": "C2", "test": "FTP_TLS_POLICY", "machine": "PHARM-DC1", "exit_code": 0, "evidence": "c2_ftp_tls_policy_result.json"}
+{"time_utc": "2026-12-04T01:10:04.943392+00:00", "event": "approval", "control": "C5", "test": "MANAGER_EFFECTIVE_POLICY", "machine": "PHARM-DC1", "approved": true}
+{"time_utc": "2026-12-04T01:10:08.213736+00:00", "event": "execution", "control": "C5", "test": "MANAGER_EFFECTIVE_POLICY", "machine": "PHARM-DC1", "exit_code": 0, "evidence": "c5_manager_effective_policy_result.json"}
+{"time_utc": "2026-12-04T01:34:36.247385+00:00", "event": "approval", "control": "C3", "test": "SMB_SERVER_SIGNING", "machine": "PHARM-DC1", "approved": true}
+{"time_utc": "2026-12-04T01:34:39.642872+00:00", "event": "execution", "control": "C3", "test": "SMB_SERVER_SIGNING", "machine": "PHARM-DC1", "exit_code": 0, "evidence": "c3_smb_server_signing_result.json"}

@@ -1,0 +1,9 @@
+{
+  "control_id": "C3",
+  "test_id": "SMB_CLIENT_SIGNING",
+  "machine": "MGR-PC1",
+  "time_utc": "2026-12-04T01:59:48.431878+00:00",
+  "exit_code": 0,
+  "stdout": "{\"RequireSecuritySignature\":true}\n",
+  "stderr": ""
+}

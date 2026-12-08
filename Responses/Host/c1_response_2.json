@@ -1,0 +1,5 @@
+{
+  "assessment": "pass",
+  "reason": "The evidence shows that the PHARMACY IIS site returns a 200 HTTP status code when accessed over HTTPS, indicating the page is served correctly. When accessed over plain HTTP, the server responds with a 403 Forbidden status, effectively rejecting the request. This confirms that the site serves the same page over trusted HTTPS and rejects plain HTTP, fulfilling the SSL requirement.",
+  "test_id": null
+}

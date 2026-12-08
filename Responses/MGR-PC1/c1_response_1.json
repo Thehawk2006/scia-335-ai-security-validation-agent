@@ -1,0 +1,5 @@
+﻿{
+    "test_id":  "HTTP_PAGE",
+    "reason":  "No evidence was provided for the HTTP test (HTTP_PAGE) to confirm that plain HTTP requests are rejected. The only evidence available indicates that HTTPS requests succeed (HTTP_STATUS=200), but without the HTTP test results, it is unknown if the site rejects plain HTTP as required.",
+    "assessment":  "fail"
+}

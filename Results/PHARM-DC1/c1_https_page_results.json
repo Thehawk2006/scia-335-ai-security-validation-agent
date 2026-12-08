@@ -1,0 +1,9 @@
+{
+  "control_id": "C1",
+  "test_id": "HTTPS_PAGE",
+  "machine": "MGR-PC1",
+  "time_utc": "2026-12-03T17:09:07.247153+00:00",
+  "exit_code": 0,
+  "stdout": "HTTP_STATUS=200",
+  "stderr": ""
+}

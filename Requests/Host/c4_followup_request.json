@@ -1,0 +1,10 @@
+{
+  "control": "C4",
+  "requirement": "The lab server must deny Remote Desktop connections.",
+  "evidence": {
+    "test_id": "RDP_SETTING",
+    "fDenyTSConnections": 1,
+    "execution": "manual"
+  },
+  "instruction": "Assess what this registry evidence establishes and what remains unverified. Return JSON with assessment, reason, and next_test_id. Choose RDP_PORT if a client check of TCP port 3389 would help, or null if no further test is needed."
+}

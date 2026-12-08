@@ -1,0 +1,5 @@
+{
+  "assessment": "pass",
+  "reason": "The supplied policy details match the requirement exactly: minimum password length is 12, complexity is enabled, minimum password age is 10 days, lockout threshold is 4, lockout duration is 20 minutes, and lockout observation window is 20 minutes.",
+  "test_id": null
+}

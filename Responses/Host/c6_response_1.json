@@ -1,0 +1,5 @@
+{
+  "assessment": "PASS",
+  "reason": "The evidence shows that the system administrator has set policies to prevent the Sales user on SALES-PC1 from installing the 7-Zip MSI, directly fulfilling the requirement.",
+  "test_id": null
+}

@@ -1,0 +1,5 @@
+{
+  "assessment": "passed",
+  "reason": "Both PHARM-DC1 (server) and MGR-PC1 (client) have RequireSecuritySignature set to true, meeting the requirement that both incoming and outgoing SMB connections require signing.",
+  "test_id": null
+}

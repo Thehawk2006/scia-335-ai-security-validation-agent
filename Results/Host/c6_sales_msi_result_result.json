@@ -1,0 +1,10 @@
+{
+  "control_id": "C6",
+  "test_id": "SALES_MSI_RESULT",
+  "machine": "SALES-PC1",
+  "execution": "manual",
+  "source": "Transcribed from the Sales account and Windows Installer screenshots",
+  "account_context": "The signed-in user belonged to the Sales OU and Sales Staff group.",
+  "action": "Opened the 7-Zip MSI from the lab software share.",
+  "observed_result": "The system administrator has set policies to prevent this installation."
+}

@@ -2,6 +2,9 @@
 
 This Stage 3 project uses a human-in-the-loop agent to validate security controls in the PHARMACY Windows domain. The host reviewer sends a requirement, available test IDs, and collected evidence to the OpenAI API. The VM collector checks the selected ID and machine, displays the fixed command, and requires the operator to type `YES` before execution. The operator reviews the evidence and makes the final decision.
 
+# Report Link:
+  [Read the Stage 3 validation report (PDF)](SCIA%20335%20Stage%203%20Report.pdf)
+
 ## Where to start
 
 Extract the ZIP before opening the scripts. You can review the saved run without an API key or a live VM.
